@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analisis &amp; Kalkulator CPNS 2026 Nisa (Setara SMA / Paket C)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">CAT</span>
+        <div>
+          <h1 class="brand-title">Portal Analisis CPNS 2026 untuk Nisa (Setara SMA / Paket C)</h1>
+          <p class="brand-sub">Formasi 2026 Jalur SLTA, Estimasi Peluang, Kalkulator Skor, dan 13.134 Data Pembanding 2024</p>
+        </div>
+      </div>
+      <div class="header-meta">
+        <div>Ijazah Sah Saat Ini: Paket C IPS / Setara SMA</div>
+        <div>Tutup Pendaftaran CPNS 2026: 21 Desember 2026</div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <section class="card score-banner" aria-label="Ringkasan skor simulasi">
+      <h2>Simulasi Skor SKD &amp; SKB + Pemetaan Peluang Nisa</h2>
+      <p class="lead">Integrasi resmi 40% SKD + 60% SKB terhadap persaingan BKN CPNS 2026 (per 17 Desember 2026) dan dataset 13.134 peserta SLTA Pemerintah Aceh 2024.</p>
+      <div class="hero-metrics">
+        <div class="metric-box">
+          <span id="hero-skd" class="metric-val tabular">383</span>
+          <span class="metric-lbl">SKD /550 (<span id="hero-pg-text">Lulus PG</span>)</span>
+        </div>
+        <div class="metric-box">
+          <span id="hero-skb" class="metric-val tabular">75,00</span>
+          <span class="metric-lbl">SKB /100 (Bobot 60%: <span id="hero-skb60">45,00</span>)</span>
+        </div>
+        <div class="metric-box accent-box">
+          <span id="hero-akhir" class="metric-val tabular">72,855</span>
+          <span class="metric-lbl">Skor Akhir (40% SKD + 60% SKB)</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="main-tabs" role="tablist" aria-label="Bagian portal analisis CPNS Nisa">
+      <button type="button" class="tab-btn" role="tab" id="tab-nisa" aria-controls="panel-nisa" aria-selected="true">1. Profil &amp; Formasi 2026</button>
+      <button type="button" class="tab-btn" role="tab" id="tab-hitung" aria-controls="panel-hitung" aria-selected="false">2. Hitung Skor SKD &amp; SKB</button>
+      <button type="button" class="tab-btn" role="tab" id="tab-target" aria-controls="panel-target" aria-selected="false">3. Target &amp; Estimasi Skor</button>
+      <button type="button" class="tab-btn" role="tab" id="tab-saingan" aria-controls="panel-saingan" aria-selected="false">4. Data Saingan 2024 (SLTA)</button>
+    </div>
+
+    <div id="data-error-state" class="card state-box" hidden>
+      <h3>Data Referensi Gagal Dimuat</h3>
+      <p>Berkas <code>data.js</code> tidak ditemukan atau gagal dibaca oleh browser. Pastikan <code>data.js</code> berada di folder yang sama dengan <code>index.html</code>.</p>
+      <button type="button" id="btn-reload-page" class="btn-primary">Muat Ulang Halaman</button>
+    </div>
+
+    <section id="panel-nisa" class="panel" role="tabpanel" aria-labelledby="tab-nisa">
+      <div class="stack-16">
+        <div class="grid-2">
+          <div class="card">
+            <h3 class="section-title">Ringkasan Profil &amp; Kondisi Nisa (Desember 2026)</h3>
+            <ul class="kv-list">
+              <li><strong>Kandidat:</strong> Nisa (Usia 23 tahun, lahir Okt 2003; masuk syarat 18 sampai 25/35 tahun).</li>
+              <li><strong>Domisili Saat Ini:</strong> Cipete Utara, Jakarta Selatan (Asal: Probolinggo, Jawa Timur).</li>
+              <li><strong>Ijazah Sah Saat Daftar CPNS 2026:</strong> Paket C IPS / Setara SMA (S1 PAI STAI Al-Hikmah masih tahap menjelang skripsi, belum lulus S1 sehingga wajib melamar jalur SLTA).</li>
+              <li><strong>Pengalaman &amp; Skill:</strong> Mengajar MI &amp; Tahfidz (~3 tahun), Barista (6 bulan), MS Word, Excel, PowerPoint. Belum memiliki sertifikat TOEFL.</li>
+              <li><strong>Jadwal Kuliah Aktif:</strong> Senin 16.00-20.00, Jumat 16.00-20.00, Minggu 10.00-18.00. Jika lolos CPNS (penetapan NIP Mei 2027), semester depan tahap skripsi sehingga perlu koordinasi jam kerja PNS (Senin-Jumat) dengan kampus.</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3 class="section-title">Simulasi Ekonomi &amp; Checklist Verifikasi Wajib</h3>
+            <div class="pg-list" style="margin-top: 0;">
+              <div class="pg-item">
+                <span>Pemasukan Mengajar Saat Ini (4 hari/mgg)</span>
+                <strong class="tabular">~Rp800.000 - Rp866.667 / bln</strong>
+              </div>
+              <div class="pg-item">
+                <span>Pengeluaran Tetap (Kos Rp750 rb + Cicilan Laptop Rp500 rb, sisa 7 bln)</span>
+                <strong class="tabular">Rp1.250.000 / bln (Defisit ~Rp383 rb)</strong>
+              </div>
+              <div class="pg-item">
+                <span>Target Gaji Minimal Nisa vs Estimasi CPNS SLTA 2026</span>
+                <span class="badge badge-ok">Rp5,2 - Rp6,85 jt / bln (Melebihi target Rp2 jt)</span>
+              </div>
+            </div>
+            <div class="note-box">
+              <strong>4 Hal Wajib Nisa Cek Sebelum Klik Submit (Sebelum 21 Des 2026):</strong>
+              <div>1. Pastikan ijazah fisik legal atas nama resmi (Paket C IPS atau SMA Daarul Qur'an) + daftar nilai asli.</div>
+              <div>2. Ukur tinggi badan tanpa alas kaki (syarat Mahkamah Agung: minimal 158 cm; Kemenimipas: minimal 160 cm; Kemenham &amp; Kemenkum Administrasi: tanpa syarat tinggi).</div>
+              <div>3. Cek rata-rata nilai ijazah (MA mensyaratkan minimal 7,0; Kementan 7,50; Kemenham tidak mensyaratkan batas nilai).</div>
+              <div>4. Jika memilih Mahkamah Agung, pastikan status perkawinan sesuai syarat belum menikah.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="field-row">
+            <h3 class="section-title" style="margin: 0;">Filter Kecocokan Formasi CPNS 2026 Setara SMA untuk Nisa</h3>
+            <span class="hint">Data BKN per 17 Desember 2026 pukul 08.00 WIB</span>
+          </div>
+
+          <div class="nisa-filters">
+            <div>
+              <label for="nisa-tinggi">Tinggi Badan Nisa Saat Ini</label>
+              <select id="nisa-tinggi">
+                <option value="unknown">Belum diukur / tidak tahu</option>
+                <option value="under158">Di bawah 158 cm</option>
+                <option value="158_159">158 cm sampai 159 cm</option>
+                <option value="ge160">160 cm atau lebih</option>
+              </select>
+            </div>
+            <div>
+              <label for="nisa-nilai">Rata-Rata Nilai Ijazah Paket C / SMA</label>
+              <select id="nisa-nilai">
+                <option value="unknown">Belum dicek di ijazah</option>
+                <option value="under70">Di bawah 7,0 (skala 10)</option>
+                <option value="70_74">7,0 sampai 7,49</option>
+                <option value="ge75">7,50 atau lebih</option>
+              </select>
+            </div>
+            <div>
+              <label for="nisa-pref">Preferensi Jenis Tugas</label>
+              <select id="nisa-pref">
+                <option value="office">Utamakan Administrasi Kantor (Non-Fisik Berat)</option>
+                <option value="all">Semua (Termasuk Lapangan / Penjaga Tahanan)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Instansi &amp; Jabatan CPNS 2026</th>
+                  <th>Kuota SLTA</th>
+                  <th>Syarat Paket C, Fisik &amp; Nilai</th>
+                  <th>Pelamar BKN 17 Des 2026</th>
+                  <th>Estimasi Gaji / Bln</th>
+                  <th>Target Skor Aman</th>
+                  <th>Status untuk Nisa</th>
+                </tr>
+              </thead>
+              <tbody id="nisa-2026-body"></tbody>
+            </table>
+          </div>
+
+          <div class="note-box">
+            <strong>Formasi SLTA Lain yang Sebaiknya Dihindari Nisa:</strong>
+            <strong>BSSN (200 kursi)</strong> mewajibkan nilai rapor Matematika &amp; B. Inggris minimal 80 (Sem 1-6) dan membatasi IPA bila bukan Kurikulum Merdeka;
+            <strong>KKP (~100 kursi SLTA)</strong> mayoritas awak kapal (butuh sertifikat pelaut);
+            <strong>Kemenhut (Polhut Pemula)</strong> terpadat #1 nasional (306.991 pelamar / 180.039 submit) + tes fisik kehutanan;
+            <strong>Badan Gizi Nasional (BGN)</strong> dan <strong>Kemenag 2026</strong> tidak membuka jalur SLTA/SMA.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-hitung" class="panel" role="tabpanel" aria-labelledby="tab-hitung" hidden>
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="section-title">Input Nilai SKD (Bobot 40%)</h3>
+          <div class="field-group">
+            <div class="field-row">
+              <label for="in-twk">TWK (Tes Wawasan Kebangsaan)</label>
+              <span class="hint">Maks 150 | PG Umum: 65</span>
+            </div>
+            <input type="number" id="in-twk" min="0" max="150" step="5" value="85">
+          </div>
+          <div class="field-group">
+            <div class="field-row">
+              <label for="in-tiu">TIU (Tes Intelegensi Umum)</label>
+              <span class="hint">Maks 175 | PG Umum: 80</span>
+            </div>
+            <input type="number" id="in-tiu" min="0" max="175" step="5" value="110">
+          </div>
+          <div class="field-group">
+            <div class="field-row">
+              <label for="in-tkp">TKP (Tes Karakteristik Pribadi)</label>
+              <span class="hint">Maks 225 | PG Umum: 166</span>
+            </div>
+            <input type="number" id="in-tkp" min="0" max="225" step="1" value="188">
+          </div>
+          <div class="preset-row" aria-label="Preset skor SKD">
+            <button type="button" class="btn-secondary" data-preset="311">Batas PG (311)</button>
+            <button type="button" class="btn-secondary" data-preset="383">Median P/L SLTA (383)</button>
+            <button type="button" class="btn-secondary" data-preset="410">Target Kemenham/MA (410)</button>
+            <button type="button" class="btn-secondary" data-preset="440">Klaster Atas (440)</button>
+          </div>
+          <div id="pg-breakdown" class="pg-list" aria-live="polite"></div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Input Nilai SKB (Bobot 60%)</h3>
+          <div class="field-group">
+            <div class="field-row">
+              <label for="in-skb-mode">Skema Penilaian SKB</label>
+              <span class="hint">Sesuaikan dengan instansi target</span>
+            </div>
+            <select id="in-skb-mode">
+              <option value="direct">Langsung Skala 100 (Pengadministrasi Kemenham / Kemenkum / MA)</option>
+              <option value="split">Gabungan 50% CAT + 50% Non-CAT (Penjaga Tahanan / Polhut)</option>
+            </select>
+          </div>
+
+          <div id="skb-direct-wrap" class="field-group">
+            <div class="field-row">
+              <label for="in-skb">Nilai SKB Total (0 sampai 100)</label>
+              <span class="hint">Skor Bobot 60%: <strong id="calc-skb60" class="tabular">45,00</strong></span>
+            </div>
+            <input type="number" id="in-skb" min="0" max="100" step="0.1" value="75">
+            <input type="range" id="in-skb-range" min="0" max="100" step="0.5" value="75" aria-label="Penggeser nilai SKB">
+          </div>
+
+          <div id="skb-split-wrap" hidden>
+            <div class="field-group">
+              <div class="field-row">
+                <label for="in-skb-cat">SKB CAT BKN (Skala 0 sampai 500)</label>
+                <span class="hint">Bobot 50% SKB (30% Akhir)</span>
+              </div>
+              <input type="number" id="in-skb-cat" min="0" max="500" step="5" value="375">
+            </div>
+            <div class="field-group">
+              <div class="field-row">
+                <label for="in-skb-noncat">SKB Non-CAT: Kesamaptaan / Wawancara / Psikotes (0 sampai 100)</label>
+                <span class="hint">Bobot 50% SKB (30% Akhir)</span>
+              </div>
+              <input type="number" id="in-skb-noncat" min="0" max="100" step="0.5" value="75">
+            </div>
+          </div>
+
+          <div class="note-box">
+            <strong>Rincian Bobot Resmi BKN:</strong>
+            <div>Skor SKD (40%) = (<span id="calc-skd-raw" class="tabular">383</span> / 5,5) x 40% = <strong id="calc-skd40" class="tabular">27,855</strong></div>
+            <div>Skor SKB (60%) = <span id="calc-skb-raw" class="tabular">75,00</span> x 60% = <strong id="calc-skb60-note" class="tabular">45,000</strong></div>
+            <div>Total Nilai Akhir = <strong id="calc-total-note" class="tabular">72,855</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-target" class="panel" role="tabpanel" aria-labelledby="tab-target" hidden>
+      <div class="grid-2">
+        <div class="card">
+          <h3 class="section-title">Target SKB Minimal Berdasarkan SKD Anda (<span id="tgt-skd-val" class="tabular">383</span>)</h3>
+          <p class="hint">Menghitung skor SKB (0 sampai 100) yang dibutuhkan untuk menyamai ambang nyata peserta lolos (P/L) CPNS SLTA 2024 dan estimasi formasi padat 2026.</p>
+          <div class="table-wrap" style="margin-top: 12px;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Acuan Kelulusan</th>
+                  <th>Nilai Akhir</th>
+                  <th>Butuh SKB (/100)</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="target-matrix-body"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 class="section-title">Simulasi Posisi di Dataset Pembanding 2024 (SLTA)</h3>
+          <p class="hint">Menggunakan input SKD (<span id="tgt-skd-2" class="tabular">383</span>) dan Skor Akhir (<span id="tgt-akhir-2" class="tabular">72,855</span>) saat ini terhadap data resmi 2024 Pemerintah Aceh.</p>
+          <div class="table-wrap" style="margin-top: 12px;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Jabatan SLTA (Formasi)</th>
+                  <th>Peringkat SKD</th>
+                  <th>Peringkat Akhir</th>
+                </tr>
+              </thead>
+              <tbody id="position-by-job-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="panel-saingan" class="panel" role="tabpanel" aria-labelledby="tab-saingan" hidden>
+      <div class="card">
+        <div class="field-row" style="margin-bottom: 8px;">
+          <h3 class="section-title" style="margin: 0;">Dataset Resmi Pemerintah Aceh 2024 (Setara SMA/SLTA)</h3>
+          <span class="hint">Pilih jabatan lalu bandingkan skor Anda</span>
+        </div>
+
+        <div id="job-pills" class="group-pills" role="group" aria-label="Filter jabatan formasi SLTA"></div>
+
+        <div class="sub-tabs" role="tablist" aria-label="Tampilan dataset Aceh 2024">
+          <button type="button" class="subtab-btn" role="tab" id="subtab-skd" aria-selected="true">Potensi SKD 2024</button>
+          <button type="button" class="subtab-btn" role="tab" id="subtab-integrasi" aria-selected="false">Integrasi SKD+SKB</button>
+          <button type="button" class="subtab-btn" role="tab" id="subtab-rekap" aria-selected="false">Rekap Jabatan</button>
+        </div>
+
+        <div id="subpanel-list">
+          <div class="stats-4" id="summary-cards"></div>
+
+          <div class="filters-bar">
+            <div>
+              <label for="f-search">Cari nama, no peserta, atau unit</label>
+              <input type="search" id="f-search" placeholder="Ketik nama, nomor peserta, atau unit...">
+            </div>
+            <div>
+              <label for="f-status">Status</label>
+              <select id="f-status"></select>
+            </div>
+            <div>
+              <label for="f-pend">Pendidikan</label>
+              <select id="f-pend"></select>
+            </div>
+            <div>
+              <label for="f-sort">Urutan</label>
+              <select id="f-sort">
+                <option value="desc">Skor Tertinggi</option>
+                <option value="asc">Skor Terendah</option>
+              </select>
+            </div>
+            <div>
+              <button type="button" id="btn-reset-filters" class="btn-secondary">Reset Filter</button>
+            </div>
+          </div>
+
+          <div id="table-empty" class="state-box" hidden>
+            <h3>Tidak Ada Peserta yang Cocok</h3>
+            <p id="empty-reason">Filter atau kata kunci pencarian tidak menemukan peserta pada kelompok ini.</p>
+            <button type="button" id="btn-empty-reset" class="btn-primary">Reset Semua Filter</button>
+          </div>
+
+          <div id="data-table-wrap" class="table-wrap">
+            <table>
+              <thead id="data-table-head"></thead>
+              <tbody id="data-table-body"></tbody>
+            </table>
+          </div>
+
+          <div class="pagination" id="pagination-bar">
+            <div id="page-info" class="hint tabular"></div>
+            <div class="page-controls">
+              <label for="page-size" class="hint">Baris:</label>
+              <select id="page-size" style="width: auto; min-width: 78px;">
+                <option value="25">25</option>
+                <option value="50" selected>50</option>
+                <option value="100">100</option>
+              </select>
+              <button type="button" id="btn-prev" class="btn-secondary">Sebelumnya</button>
+              <button type="button" id="btn-next" class="btn-secondary">Berikutnya</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="subpanel-rekap" hidden>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Jabatan Formasi (SLTA/SMA/SMK)</th>
+                  <th>Formasi</th>
+                  <th>Peserta SKD</th>
+                  <th>Hadir</th>
+                  <th>Lolos SKB (P/L)</th>
+                  <th>SKD Min P/L</th>
+                  <th>SKD Med P/L</th>
+                  <th>SKD Maks</th>
+                  <th>Lulus Akhir</th>
+                  <th>Akhir Min P/L</th>
+                  <th>Akhir Med P/L</th>
+                  <th>Akhir Maks P/L</th>
+                </tr>
+              </thead>
+              <tbody id="rekap-table-body"></tbody>
+            </table>
+          </div>
+          <div class="note-box">
+            <strong>Keterangan Singkatan Resmi BKN:</strong>
+            <strong>P/L</strong> = Lulus PG dan masuk kuota 3x formasi (tahap SKD) atau Lulus Akhir (tahap Integrasi);
+            <strong>P</strong> = Memenuhi PG SKD tetapi kalah peringkat kuota 3x formasi;
+            <strong>TL</strong> = Tidak Lulus;
+            <strong>TH</strong> = Tidak Hadir ujian.
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        Sumber data pembanding 2024: <a href="https://bka.acehprov.go.id/baca/2024/08/19/seleksi-pengadaan-calon-pegawai-negeri-sipil-di-lingkungan-pemerintah-aceh-tahun-2024" target="_blank" rel="noopener noreferrer">Pengumuman Resmi Pemerintah Aceh (BKA) CPNS TA 2024</a> (13.134 SKD, 400 Integrasi). Statistik pendaftar 2026 mengacu rilis BKN per 17 Desember 2026 dan pengumuman resmi masing-masing instansi.
+      </div>
+      <div>Simulasi mandiri untuk perencanaan belajar dan pendaftaran Nisa (bukan portal resmi BKN/SSCASN).</div>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
